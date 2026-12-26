@@ -56,22 +56,22 @@ I study MIS with a cybersecurity engineering minor at Iowa State. I was a cyber 
 
 <table>
 <tr>
-<td align="center" width="25%">
+<td align="center" valign="top" width="160">
 <img src="assets/icons/gta4.svg" width="96" alt=""><br>
 <b>GTA IV</b><br>
-<sub>No, I don't want to go bowling</sub>
+<sub>Not now, bowling later</sub>
 </td>
-<td align="center" width="25%">
+<td align="center" valign="top" width="160">
 <img src="assets/icons/bioshock.svg" width="96" alt=""><br>
 <b>BioShock</b><br>
 <sub>Nice city. Bit leaky.</sub>
 </td>
-<td align="center" width="25%">
+<td align="center" valign="top" width="160">
 <img src="assets/icons/wildlands.svg" width="96" alt=""><br>
-<b>Ghost Recon Wildlands</b><br>
-<sub>Drone first, questions later</sub>
+<b>Ghost&nbsp;Recon&nbsp;Wildlands</b><br>
+<sub>Drone first, always</sub>
 </td>
-<td align="center" width="25%">
+<td align="center" valign="top" width="160">
 <img src="assets/icons/megabonk.svg" width="96" alt=""><br>
 <b>Megabonk</b><br>
 <sub>One more run</sub>
@@ -83,17 +83,17 @@ I study MIS with a cybersecurity engineering minor at Iowa State. I was a cyber 
 
 <table>
 <tr>
-<td align="center" width="33%">
+<td align="center" valign="top" width="216">
 <img src="assets/icons/impractical-jokers.svg" width="96" alt=""><br>
 <b>Impractical Jokers</b><br>
 <sub>Act natural</sub>
 </td>
-<td align="center" width="33%">
+<td align="center" valign="top" width="216">
 <img src="assets/icons/ted.svg" width="96" alt=""><br>
-<b>Ted: The Animated Series</b><br>
+<b>Ted:&nbsp;The&nbsp;Animated&nbsp;Series</b><br>
 <sub>Thunder buddies for life</sub>
 </td>
-<td align="center" width="33%">
+<td align="center" valign="top" width="216">
 <img src="assets/icons/the-office.svg" width="96" alt=""><br>
 <b>The Office</b><br>
 <sub>Superfan episodes, obviously</sub>
