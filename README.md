@@ -1,4 +1,4 @@
-<p align="center"><img src="banner.svg" alt="Aden Muhamedagic. I find the gaps, then I build the fix." width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="Aden Muhamedagic. I find the gaps, then I build the fix." width="100%"></p>
 
 ## Hey, I'm Aden 👋
 
@@ -8,21 +8,98 @@ I study MIS with a cybersecurity engineering minor at Iowa State. I was a cyber 
 
 ## Stuff I've made
 
-| | |
-|---|---|
-| 🔭 [**Outpost**](https://github.com/Bosanac515/outpost) | Checks a website's security the way a stranger would. It only looks, it never pokes. |
-| ⬛ [**Redactor**](https://github.com/Bosanac515/Redactor) | Lets you use AI on a pentest report without handing over your client. |
-| 🐦 [**Augur**](https://github.com/Bosanac515/Augur) | Give it a box's IP, get a ranked list of what to try first. HTB and THM only. |
-| 🏰 [**Ironkeep**](https://github.com/Bosanac515/Ironkeep) | Free security and PC care for Windows 11. Still in beta, and it asks before it touches anything. |
-| 🛋️ [**Loft Lab**](https://loftlab.bosatek.com) | A 3D planner for a two-level loft. Move the couch without moving the couch. |
+<table>
+<tr>
+<td width="72"><a href="https://github.com/Bosanac515/outpost"><img src="assets/icons/outpost.svg" width="52" alt=""></a></td>
+<td><a href="https://github.com/Bosanac515/outpost"><b>Outpost</b></a><br>Checks a website's security the way a stranger would. It only looks, it never pokes.</td>
+</tr>
+<tr>
+<td width="72"><a href="https://github.com/Bosanac515/Redactor"><img src="assets/icons/redactor.svg" width="52" alt=""></a></td>
+<td><a href="https://github.com/Bosanac515/Redactor"><b>Redactor</b></a><br>Lets you use AI on a pentest report without handing over your client.</td>
+</tr>
+<tr>
+<td width="72"><a href="https://github.com/Bosanac515/Augur"><img src="assets/icons/augur.svg" width="52" alt=""></a></td>
+<td><a href="https://github.com/Bosanac515/Augur"><b>Augur</b></a><br>Give it a box's IP, get a ranked list of what to try first. HTB and THM only.</td>
+</tr>
+<tr>
+<td width="72"><a href="https://github.com/Bosanac515/Ironkeep"><img src="assets/icons/ironkeep.svg" width="52" alt=""></a></td>
+<td><a href="https://github.com/Bosanac515/Ironkeep"><b>Ironkeep</b></a><br>Free security and PC care for Windows 11. Still in beta, and it asks before it touches anything.</td>
+</tr>
+<tr>
+<td width="72"><a href="https://loftlab.bosatek.com"><img src="assets/icons/loftlab.svg" width="52" alt=""></a></td>
+<td><a href="https://loftlab.bosatek.com"><b>Loft Lab</b></a><br>A 3D planner for a two-level loft. Move the couch without moving the couch.</td>
+</tr>
+</table>
 
 ## Off the clock
 
-- 🥇 1st place at LooCon CTF 2026
-- 🌍 11th globally in picoCTF 2026
-- 🧩 Top 3% on TryHackMe
-- 🎿 Hacking and Cybersecurity Club, Ski and Snowboard Club
-- 🎮 Gaming, and spending way too long optimizing my workflow
+<table>
+<tr>
+<td width="72"><img src="assets/icons/hacking-club.svg" width="52" alt=""></td>
+<td><b>Hacking and Cybersecurity Club</b></td>
+</tr>
+<tr>
+<td width="72"><img src="assets/icons/snowboard-club.svg" width="52" alt=""></td>
+<td><b>Ski and Snowboard Club</b></td>
+</tr>
+<tr>
+<td width="72"><img src="assets/icons/ai-task-force.svg" width="52" alt=""></td>
+<td><b>AI Task Force at ISU</b><br>On the external and industry outreach committee.</td>
+</tr>
+<tr>
+<td width="72"><img src="assets/icons/workflow.svg" width="52" alt=""></td>
+<td><b>Optimizing my workflow</b><br>For way longer than it will ever save me.</td>
+</tr>
+</table>
+
+## Playing right now
+
+<table>
+<tr>
+<td align="center" width="25%">
+<img src="assets/icons/gta4.svg" width="96" alt=""><br>
+<b>GTA IV</b><br>
+<sub>No, I don't want to go bowling</sub>
+</td>
+<td align="center" width="25%">
+<img src="assets/icons/bioshock.svg" width="96" alt=""><br>
+<b>BioShock</b><br>
+<sub>Nice city. Bit leaky.</sub>
+</td>
+<td align="center" width="25%">
+<img src="assets/icons/wildlands.svg" width="96" alt=""><br>
+<b>Ghost Recon Wildlands</b><br>
+<sub>Drone first, questions later</sub>
+</td>
+<td align="center" width="25%">
+<img src="assets/icons/megabonk.svg" width="96" alt=""><br>
+<b>Megabonk</b><br>
+<sub>One more run</sub>
+</td>
+</tr>
+</table>
+
+## Watching right now
+
+<table>
+<tr>
+<td align="center" width="33%">
+<img src="assets/icons/impractical-jokers.svg" width="96" alt=""><br>
+<b>Impractical Jokers</b><br>
+<sub>Act natural</sub>
+</td>
+<td align="center" width="33%">
+<img src="assets/icons/ted.svg" width="96" alt=""><br>
+<b>Ted: The Animated Series</b><br>
+<sub>Thunder buddies for life</sub>
+</td>
+<td align="center" width="33%">
+<img src="assets/icons/the-office.svg" width="96" alt=""><br>
+<b>The Office</b><br>
+<sub>Superfan episodes, obviously</sub>
+</td>
+</tr>
+</table>
 
 ## Say hi
 
