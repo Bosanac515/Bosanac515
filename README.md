@@ -62,9 +62,9 @@ I study MIS with a cybersecurity engineering minor at Iowa State. I was a cyber 
 <sub>Not now, bowling later</sub>
 </td>
 <td align="center" valign="top" width="160">
-<img src="assets/icons/bioshock.svg" width="96" alt=""><br>
-<b>BioShock</b><br>
-<sub>Nice city. Bit leaky.</sub>
+<img src="assets/icons/bioshock-infinite.svg" width="96" alt=""><br>
+<b>BioShock&nbsp;Infinite</b><br>
+<sub>Nice city. Long way down.</sub>
 </td>
 <td align="center" valign="top" width="160">
 <img src="assets/icons/wildlands.svg" width="96" alt=""><br>
